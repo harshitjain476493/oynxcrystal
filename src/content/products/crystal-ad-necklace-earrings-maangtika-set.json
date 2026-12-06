@@ -1,0 +1,42 @@
+{
+  "id": "oc-007",
+  "name": "Crystal AD Necklace, Earrings & Maangtika Set",
+  "catalogueTitle": "Alloy Multi Stone Necklace Earrings Maangtika Set Artificial Beads Adjustable Ethnic Jewellery For Women",
+  "description": "Add an elegant sparkle to your look with this beautiful crystal AD necklace set. A row of sparkling multi-stone crystals on an adjustable chain, with matching stud earrings and maangtika, for festive and special occasions.",
+  "price": 99,
+  "originalPrice": 599,
+  "category": "sets",
+  "images": [
+    "/images/products/crystal-ad-necklace-earrings-maangtika-set-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": true,
+  "bestseller": true,
+  "newArrival": false,
+  "addedOrder": 14,
+  "tags": [
+    "ad",
+    "american diamond",
+    "crystal",
+    "maangtika",
+    "set",
+    "festive",
+    "bridal"
+  ],
+  "specifications": [
+    {
+      "label": "Material",
+      "value": "Alloy, multi-stone"
+    },
+    {
+      "label": "Includes",
+      "value": "Necklace, earrings, maangtika"
+    },
+    {
+      "label": "Fit",
+      "value": "Adjustable"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

@@ -1,0 +1,31 @@
+{
+  "id": "oc-003",
+  "name": "Crescent Moon Pendant Necklace",
+  "catalogueTitle": "Gold-Tone Crescent Moon Pendant Necklace for Women | Stylish Moon Charm Necklace | Daily Wear & Party Jewellery",
+  "description": "Add a stylish celestial touch to your outfit with this crescent moon pendant necklace. A sparkling pear-cut stone sits inside a gold-tone moon charm with tiny star accents, on a fine snake chain, for daily wear and parties.",
+  "price": 199,
+  "originalPrice": 499,
+  "category": "necklaces",
+  "images": [
+    "/images/products/crescent-moon-pendant-necklace-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": true,
+  "bestseller": false,
+  "newArrival": false,
+  "addedOrder": 18,
+  "tags": [
+    "moon",
+    "celestial",
+    "pendant",
+    "gold"
+  ],
+  "specifications": [
+    {
+      "label": "Tone",
+      "value": "Gold-tone"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

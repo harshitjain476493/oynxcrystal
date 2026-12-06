@@ -1,0 +1,35 @@
+{
+  "id": "oc-005",
+  "name": "Bow Pendant Necklace",
+  "catalogueTitle": "Bow_necklace_anti_tarnish_gold_SL_1_",
+  "description": "Add a stylish touch to your everyday look with this elegant gold-tone bow pendant necklace, finished to resist tarnish.",
+  "price": 139,
+  "originalPrice": 499,
+  "category": "necklaces",
+  "images": [
+    "/images/products/bow-necklace-anti-tarnish-gold-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": false,
+  "bestseller": true,
+  "newArrival": false,
+  "addedOrder": 16,
+  "tags": [
+    "bow",
+    "anti-tarnish",
+    "pendant",
+    "gold"
+  ],
+  "specifications": [
+    {
+      "label": "Tone",
+      "value": "Gold"
+    },
+    {
+      "label": "Finish",
+      "value": "Anti-tarnish"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

@@ -1,0 +1,32 @@
+{
+  "id": "oc-013",
+  "name": "3 Pair Korean Earrings Combo — Pearl, Tulip & Bow",
+  "catalogueTitle": "3 Pair Korean Earrings Combo for Women & Girls | Pearl Tulip Bow Circle Stud Earrings | Stylish Trendy Daily Wear Party Jewellery Set",
+  "description": "Three pairs in one combo: pearl-studded bow circle earrings, gold tulip studs with crystals, and pearl circle earrings with a crystal halo. Pretty earrings for every occasion.",
+  "price": 129,
+  "originalPrice": 499,
+  "category": "earrings",
+  "images": [
+    "/images/products/3-pair-korean-earrings-combo-pearl-tulip-bow-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": false,
+  "bestseller": false,
+  "newArrival": true,
+  "addedOrder": 8,
+  "tags": [
+    "korean",
+    "combo",
+    "pearl",
+    "tulip",
+    "bow"
+  ],
+  "specifications": [
+    {
+      "label": "Pieces",
+      "value": "3 pairs: bow circle, tulip, pearl circle"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

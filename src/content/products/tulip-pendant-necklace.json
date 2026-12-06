@@ -1,0 +1,36 @@
+{
+  "id": "oc-006",
+  "name": "Tulip Pendant Necklace",
+  "catalogueTitle": "Gold-Tone Tulip Pendant Necklace for Women | Floral Cubic Zirconia Necklace | Stylish Daily Wear & Party Jewellery",
+  "description": "Make your look more elegant with this stylish tulip pendant necklace for women. A clear cubic zirconia bloom with green stone leaves on a curving stem, hung on a fine gold-tone beaded chain, for daily wear and parties.",
+  "price": 159,
+  "originalPrice": 499,
+  "category": "necklaces",
+  "images": [
+    "/images/products/tulip-pendant-necklace-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": false,
+  "bestseller": false,
+  "newArrival": false,
+  "addedOrder": 15,
+  "tags": [
+    "tulip",
+    "floral",
+    "cubic zirconia",
+    "pendant",
+    "gold"
+  ],
+  "specifications": [
+    {
+      "label": "Tone",
+      "value": "Gold-tone"
+    },
+    {
+      "label": "Stones",
+      "value": "Cubic zirconia"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

@@ -1,0 +1,43 @@
+{
+  "id": "oc-014",
+  "name": "Heart Pendant Necklace",
+  "catalogueTitle": "Gold-Plated Stainless Steel Pendant | Heart Necklace for Women | Cubic Zirconia Heart Shaped Anti Tarnish Necklace | Trendy Party Wear Jewellery",
+  "description": "Make your daily look more beautiful with this stylish heart pendant necklace. A sparkling heart-shaped cubic zirconia pendant on gold-plated stainless steel with an anti-tarnish finish.",
+  "price": 199,
+  "originalPrice": 499,
+  "category": "necklaces",
+  "images": [
+    "/images/products/heart-pendant-necklace-stainless-steel-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": true,
+  "bestseller": false,
+  "newArrival": false,
+  "addedOrder": 7,
+  "tags": [
+    "heart",
+    "pendant",
+    "stainless steel",
+    "gold plated"
+  ],
+  "specifications": [
+    {
+      "label": "Material",
+      "value": "Stainless steel"
+    },
+    {
+      "label": "Plating",
+      "value": "Gold plated"
+    },
+    {
+      "label": "Stone",
+      "value": "Cubic zirconia"
+    },
+    {
+      "label": "Finish",
+      "value": "Anti-tarnish"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

@@ -1,0 +1,33 @@
+{
+  "id": "oc-020",
+  "name": "Raksha Bandhan Gift Hamper for Sister",
+  "catalogueTitle": "Raksha Bandhan Gift Hamper for Sister | Premium Jewellery & Hair Accessories Gift Set | Bow Earrings, Flower Bracelet, Pearl Earrings, Scrunchies etc.",
+  "description": "Make Raksha Bandhan extra special with this beautiful and thoughtfully curated gift hamper for your sister. Premium jewellery and hair accessories: bow earrings, a flower bracelet, pearl earrings, scrunchies and more, with a Raksha Bandhan card.",
+  "price": 519,
+  "originalPrice": 899,
+  "category": "gift-hampers",
+  "images": [
+    "/images/products/raksha-bandhan-gift-hamper-for-sister-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": false,
+  "bestseller": false,
+  "newArrival": false,
+  "addedOrder": 1,
+  "tags": [
+    "raksha bandhan",
+    "rakhi",
+    "sister",
+    "hamper",
+    "gift",
+    "festive"
+  ],
+  "specifications": [
+    {
+      "label": "Includes",
+      "value": "Bow earrings, flower bracelet, pearl earrings, scrunchies and more"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

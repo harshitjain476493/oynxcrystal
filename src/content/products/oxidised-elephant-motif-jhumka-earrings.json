@@ -1,0 +1,37 @@
+{
+  "id": "oc-016",
+  "name": "Oxidised Elephant Motif Jhumka Earrings",
+  "catalogueTitle": "Oxidised Silver Plated Elephant Motif Jhumka Earrings for Women with Purple Stone & Pearl Drops | Traditional Earrings",
+  "description": "Add a royal ethnic touch to your jewellery collection with these oxidised silver-plated jhumka earrings. An elephant motif dome with purple stones and a row of pearl drops, finished with a floral stud top.",
+  "price": 149,
+  "originalPrice": 499,
+  "category": "earrings",
+  "images": [
+    "/images/products/oxidised-elephant-motif-jhumka-earrings-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": true,
+  "bestseller": false,
+  "newArrival": false,
+  "addedOrder": 5,
+  "tags": [
+    "jhumka",
+    "oxidised",
+    "silver",
+    "elephant",
+    "ethnic",
+    "traditional"
+  ],
+  "specifications": [
+    {
+      "label": "Plating",
+      "value": "Oxidised silver plated"
+    },
+    {
+      "label": "Stones",
+      "value": "Purple stones, pearl drops"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

@@ -1,0 +1,33 @@
+{
+  "id": "oc-010",
+  "name": "4 Pair Korean Earrings Combo — Pearl, Bow & Butterfly",
+  "catalogueTitle": "4 Pair Korean Earrings Combo for Women & Girls | Pearl Bow Butterfly Hoop Stud & Drop Earrings | Trendy Stylish Daily Wear Party Jewellery Set",
+  "description": "Four pairs in one combo: gold bow studs, pearl drop earrings, crystal butterfly studs with pearls, and pearl hoop earrings. Stylish, versatile and perfect for every occasion, from daily wear to parties.",
+  "price": 159,
+  "originalPrice": 499,
+  "category": "earrings",
+  "images": [
+    "/images/products/4-pair-korean-earrings-combo-pearl-bow-butterfly-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": true,
+  "bestseller": true,
+  "newArrival": true,
+  "addedOrder": 11,
+  "tags": [
+    "korean",
+    "combo",
+    "pearl",
+    "bow",
+    "butterfly",
+    "studs"
+  ],
+  "specifications": [
+    {
+      "label": "Pieces",
+      "value": "4 pairs: bow, pearl drop, butterfly, pearl hoop"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

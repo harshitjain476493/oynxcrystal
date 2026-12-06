@@ -1,0 +1,32 @@
+{
+  "id": "oc-008",
+  "name": "Tulip Chain Bracelet",
+  "catalogueTitle": "Tulip Bracelet for Women & Girls | Stylish Chain Bracelet | Anti Tarnish Floral Charm Bracelet | Aesthetic Hand Accessories for Gifting",
+  "description": "Add a beautiful floral touch to your jewellery collection with this elegant tulip chain bracelet. Pink and clear crystal tulip charms along a gold-tone vine with an anti-tarnish finish, a lovely gift.",
+  "price": 199,
+  "originalPrice": 499,
+  "category": "bracelets",
+  "images": [
+    "/images/products/tulip-chain-bracelet-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": false,
+  "bestseller": false,
+  "newArrival": true,
+  "addedOrder": 13,
+  "tags": [
+    "tulip",
+    "floral",
+    "pink",
+    "chain",
+    "anti-tarnish"
+  ],
+  "specifications": [
+    {
+      "label": "Finish",
+      "value": "Anti-tarnish"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

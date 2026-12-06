@@ -1,0 +1,39 @@
+{
+  "id": "oc-019",
+  "name": "Kundan-Style Jhoomar Earrings",
+  "catalogueTitle": "Silver-Plated Kundan Style Jhoomar Earrings with Clear Polki Stones & White Pearl Drops, Bridal Chandbali Dangler, Ethnic Indian Festive Wedding Set",
+  "description": "Statement silver-plated kundan-style jhoomar earrings with clear polki stones and cascading white pearl drops. A bridal chandbali dangler for festive and wedding looks.",
+  "price": 199,
+  "originalPrice": 399,
+  "category": "earrings",
+  "images": [
+    "/images/products/kundan-style-jhoomar-earrings-polki-1.webp",
+    "/images/products/kundan-style-jhoomar-earrings-polki-2.webp"
+  ],
+  "availability": "in_stock",
+  "featured": false,
+  "bestseller": false,
+  "newArrival": false,
+  "addedOrder": 2,
+  "tags": [
+    "kundan",
+    "jhoomar",
+    "polki",
+    "silver",
+    "festive",
+    "wedding",
+    "ethnic"
+  ],
+  "specifications": [
+    {
+      "label": "Plating",
+      "value": "Silver plated"
+    },
+    {
+      "label": "Stones",
+      "value": "Clear polki-style, white pearl drops"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

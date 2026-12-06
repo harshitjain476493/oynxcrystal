@@ -1,0 +1,37 @@
+{
+  "id": "oc-004",
+  "name": "Pink Blossom Pendant Necklace",
+  "catalogueTitle": "Gold-Tone Floral Necklace with Pink Cubic Zirconia | Pink Flower Pendant Necklace for Women & Girls | Beautiful Floral Jewellery",
+  "description": "Enhance your style with this beautiful pink flower pendant necklace for women and girls. Five pink cubic zirconia petals around a pearl centre form a delicate blossom on a gold-tone chain.",
+  "price": 219,
+  "originalPrice": 499,
+  "category": "necklaces",
+  "images": [
+    "/images/products/pink-flower-pendant-necklace-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": true,
+  "bestseller": true,
+  "newArrival": false,
+  "addedOrder": 17,
+  "tags": [
+    "flower",
+    "floral",
+    "pink",
+    "cubic zirconia",
+    "pendant",
+    "gold"
+  ],
+  "specifications": [
+    {
+      "label": "Tone",
+      "value": "Gold-tone"
+    },
+    {
+      "label": "Stones",
+      "value": "Pink cubic zirconia"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

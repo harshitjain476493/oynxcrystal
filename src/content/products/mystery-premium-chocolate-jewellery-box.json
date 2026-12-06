@@ -1,0 +1,36 @@
+{
+  "id": "oc-018",
+  "name": "Mystery Premium Chocolate Jewellery Box",
+  "catalogueTitle": "mystry premium dairy milk chocolate jewellery",
+  "description": "Let’s surprise your girl with the pack of happiness and joy. The premium Dairy Milk blind bag has 15 chocolates and 5 jewellery surprises: an oxidised earring, a white flower bracelet, a bow necklace, a pearl earring and a bow earring.",
+  "price": 699,
+  "originalPrice": null,
+  "category": "gift-hampers",
+  "images": [
+    "/images/products/mystery-premium-chocolate-jewellery-box-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": true,
+  "bestseller": false,
+  "newArrival": false,
+  "addedOrder": 3,
+  "tags": [
+    "mystery",
+    "premium",
+    "chocolate",
+    "surprise",
+    "gift"
+  ],
+  "specifications": [
+    {
+      "label": "Chocolates",
+      "value": "15 Dairy Milk chocolates"
+    },
+    {
+      "label": "Jewellery",
+      "value": "5 surprises: oxidised earring, white flower bracelet, bow necklace, pearl earring, bow earring"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

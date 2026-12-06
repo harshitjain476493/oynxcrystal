@@ -1,0 +1,32 @@
+{
+  "id": "oc-012",
+  "name": "3 Pair Korean Earrings Combo — Tulip, Butterfly & Bow",
+  "catalogueTitle": "3 Pair Korean Earrings Combo for Women & Girls | Tulip Butterfly Bow Pearl Stud & Drop Earrings | Trendy Daily Wear Party Jewellery",
+  "description": "Three pairs in one combo: silver-tone tulip studs, crystal butterfly studs and gold bow earrings with pearl drops. A little sparkle for every mood.",
+  "price": 129,
+  "originalPrice": 499,
+  "category": "earrings",
+  "images": [
+    "/images/products/3-pair-korean-earrings-combo-tulip-butterfly-bow-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": false,
+  "bestseller": false,
+  "newArrival": true,
+  "addedOrder": 9,
+  "tags": [
+    "korean",
+    "combo",
+    "tulip",
+    "butterfly",
+    "bow"
+  ],
+  "specifications": [
+    {
+      "label": "Pieces",
+      "value": "3 pairs: tulip, butterfly, bow"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

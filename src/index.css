@@ -1,0 +1,143 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ivory: #faf7f2;
+  --color-porcelain: #f5f0e8;
+  --color-cream: #efe7db;
+  --color-sand: #e5d9c7;
+  --color-beige: #d6c5ad;
+  --color-line: #e6dccd;
+  --color-ink: #1f1b18;
+  --color-charcoal: #2d2824;
+  --color-muted: #6e655c;
+  --color-subtle: #978b7e;
+  --color-gold: #a6844f;
+  --color-gold-dark: #85683c;
+  --color-gold-light: #d9bf8f;
+  --color-rose: #b9787a;
+  --color-success: #4f6b50;
+  --color-danger: #a1483f;
+
+  --font-serif: 'Cormorant Garamond', 'Times New Roman', serif;
+  --font-sans: 'Jost', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --shadow-soft: 0 1px 2px rgb(31 27 24 / 0.04), 0 8px 24px -12px rgb(31 27 24 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(31 27 24 / 0.06), 0 18px 40px -16px rgb(31 27 24 / 0.28);
+
+  --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-marquee: marquee 40s linear infinite;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ivory font-sans text-ink antialiased;
+    font-weight: 400;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif font-medium tracking-tight text-ink;
+  }
+  ::selection {
+    background: rgb(166 132 79 / 0.25);
+  }
+  :focus-visible {
+    outline: 1.5px solid var(--color-gold-dark);
+    outline-offset: 3px;
+  }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  img { @apply max-w-full; }
+  input, select, textarea { font: inherit; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-luxe {
+    @apply mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-12;
+  }
+  .eyebrow {
+    @apply font-sans text-[11px] font-medium uppercase tracking-[0.28em] text-gold-dark;
+  }
+  .display {
+    @apply font-serif font-medium leading-[1.02] tracking-[-0.01em];
+  }
+  .link-underline {
+    @apply relative inline-block after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-full after:origin-right after:scale-x-0 after:bg-current after:transition-transform after:duration-500 after:ease-(--ease-luxe) hover:after:origin-left hover:after:scale-x-100;
+  }
+  .field-label {
+    @apply mb-2 block text-[11px] font-medium uppercase tracking-[0.18em] text-charcoal;
+  }
+  .field {
+    @apply block min-h-12 w-full rounded-none border border-line bg-white/70 px-4 py-3 text-[15px] text-ink placeholder:text-subtle transition-colors duration-200 outline-none focus:border-gold-dark focus:bg-white;
+  }
+  .field-error {
+    @apply border-danger/70 bg-danger/[0.03];
+  }
+  .hairline {
+    @apply h-px w-full bg-line;
+  }
+  .prose-luxe {
+    @apply max-w-none text-[15.5px] leading-[1.85] text-charcoal;
+  }
+  .prose-luxe h2 {
+    @apply mt-12 mb-4 text-[28px] leading-tight;
+  }
+  .prose-luxe h3 {
+    @apply mt-8 mb-3 text-[21px];
+  }
+  .prose-luxe p { @apply mb-4; }
+  .prose-luxe ul { @apply mb-5 list-none space-y-2 pl-0; }
+  .prose-luxe li {
+    @apply relative pl-5 before:absolute before:left-0 before:top-[0.8em] before:h-px before:w-2.5 before:bg-gold;
+  }
+  .prose-luxe a { @apply text-gold-dark underline underline-offset-4 hover:text-ink; }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+@utility pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-2.5 px-7 text-[12px] font-medium uppercase tracking-[0.2em] transition-all duration-300 ease-(--ease-luxe) select-none disabled:opacity-50;
+}
+
+@utility btn-primary {
+  @apply btn bg-ink text-ivory hover:bg-gold-dark;
+}
+
+@utility btn-gold {
+  @apply btn bg-gold text-ivory hover:bg-gold-dark;
+}
+
+@utility btn-outline {
+  @apply btn border border-ink/80 text-ink hover:bg-ink hover:text-ivory;
+}
+
+@utility btn-ghost-light {
+  @apply btn border border-ivory/60 text-ivory hover:bg-ivory hover:text-ink;
+}
+
+@utility btn-whatsapp {
+  @apply btn bg-[#1f5f46] text-ivory hover:bg-[#174a36];
+}

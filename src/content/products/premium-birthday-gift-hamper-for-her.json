@@ -1,0 +1,31 @@
+{
+  "id": "oc-001",
+  "name": "Premium Birthday Gift Hamper for Her",
+  "catalogueTitle": "Premium Birthday Gift Hamper for Her | Jewellery, Chocolates, Scrunchie & Birthday Card Gift Box | Gift for Girlfriend, Wife, Sister & Best Friend",
+  "description": "Make her birthday extra special with this beautifully curated premium birthday hamper. A ready-to-gift box with ONYX CRYSTALS jewellery, chocolates, a scrunchie and a birthday card, perfect for a girlfriend, wife, sister or best friend.",
+  "price": 499,
+  "originalPrice": 899,
+  "category": "gift-hampers",
+  "images": [
+    "/images/products/premium-birthday-gift-hamper-for-her-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": true,
+  "bestseller": true,
+  "newArrival": false,
+  "addedOrder": 20,
+  "tags": [
+    "birthday",
+    "gift",
+    "hamper",
+    "chocolate"
+  ],
+  "specifications": [
+    {
+      "label": "Includes",
+      "value": "Jewellery, chocolates, scrunchie and birthday card"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

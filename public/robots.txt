@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /checkout
+Disallow: /order-sent
+Disallow: /cart
+Disallow: /admin
+
+Sitemap: https://onyxcrystals.netlify.app/sitemap.xml

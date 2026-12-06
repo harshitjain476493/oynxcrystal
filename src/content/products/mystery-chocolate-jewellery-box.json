@@ -1,0 +1,35 @@
+{
+  "id": "oc-017",
+  "name": "Mystery Chocolate Jewellery Box",
+  "catalogueTitle": "mystery dairy milk chocolate jewellery",
+  "description": "Let’s surprise her with this sweet dreams and lovely gift. A Dairy Milk blind bag with 15 chocolates and 3 jewellery surprises inside: an oxidised earring, a bow necklace and a pearl earring.",
+  "price": 589,
+  "originalPrice": null,
+  "category": "gift-hampers",
+  "images": [
+    "/images/products/mystery-chocolate-jewellery-box-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": false,
+  "bestseller": false,
+  "newArrival": false,
+  "addedOrder": 4,
+  "tags": [
+    "mystery",
+    "chocolate",
+    "surprise",
+    "gift"
+  ],
+  "specifications": [
+    {
+      "label": "Chocolates",
+      "value": "15 Dairy Milk chocolates"
+    },
+    {
+      "label": "Jewellery",
+      "value": "3 surprises: oxidised earring, bow necklace, pearl earring"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

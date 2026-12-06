@@ -1,0 +1,41 @@
+{
+  "id": "oc-009",
+  "name": "Pink Floral Charm Bracelet",
+  "catalogueTitle": "Pink Floral Bracelet for Women | Gold Plated Crystal Flower Charm Bracelet | Korean Style Adjustable Jewellery",
+  "description": "Make your everyday look more elegant with this beautiful pink flower bracelet. Gold-plated, with pink crystal flower charms and green stone leaves along a vine, in a Korean style with an adjustable chain.",
+  "price": 229,
+  "originalPrice": 599,
+  "category": "bracelets",
+  "images": [
+    "/images/products/pink-floral-charm-bracelet-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": true,
+  "bestseller": false,
+  "newArrival": true,
+  "addedOrder": 12,
+  "tags": [
+    "flower",
+    "floral",
+    "pink",
+    "crystal",
+    "charm",
+    "gold plated"
+  ],
+  "specifications": [
+    {
+      "label": "Plating",
+      "value": "Gold plated"
+    },
+    {
+      "label": "Charms",
+      "value": "Crystal flowers"
+    },
+    {
+      "label": "Fit",
+      "value": "Adjustable"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}

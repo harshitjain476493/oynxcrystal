@@ -1,0 +1,37 @@
+{
+  "id": "oc-002",
+  "name": "Four-Leaf Clover Bracelet",
+  "catalogueTitle": "Luxury Stainless Steel Four-Leaf Clover Bracelet – Non-Fading Women's Jewelry | Gold Korean White Stylish Bracelet",
+  "description": "Add a touch of elegance to your everyday style with this beautiful white clover bracelet. Gold-tone stainless steel with five white four-leaf clover charms and an adjustable extender chain, made with a non-fading finish for daily wear.",
+  "price": 149,
+  "originalPrice": 499,
+  "category": "bracelets",
+  "images": [
+    "/images/products/four-leaf-clover-bracelet-2.webp",
+    "/images/products/four-leaf-clover-bracelet-1.webp"
+  ],
+  "availability": "in_stock",
+  "featured": true,
+  "bestseller": true,
+  "newArrival": false,
+  "addedOrder": 19,
+  "tags": [
+    "clover",
+    "stainless steel",
+    "non-fading",
+    "white",
+    "gold"
+  ],
+  "specifications": [
+    {
+      "label": "Material",
+      "value": "Stainless steel"
+    },
+    {
+      "label": "Finish",
+      "value": "Non-fading"
+    }
+  ],
+  "variants": [],
+  "hidden": false
+}
