@@ -19,17 +19,6 @@ export const SITE = {
   email: null, // add a public email address here if the business wants one shown
 }
 
-/**
- * Shipping shown at checkout.
- * enabled=false  -> the site says shipping is confirmed on WhatsApp (current behaviour).
- * enabled=true   -> flatFee is added to the estimate, and waived at/above freeAbove (if set).
- */
-export const SHIPPING = {
-  enabled: false,
-  flatFee: 0,
-  freeAbove: null,
-}
-
 export const ANNOUNCEMENTS = [
   'Shop online · Order on WhatsApp',
   'New: Korean earring combos',

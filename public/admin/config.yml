@@ -75,6 +75,7 @@ collections:
           - { label: In stock, value: in_stock }
           - { label: Only a few left, value: low_stock }
           - { label: Sold out, value: out_of_stock }
+      - { label: 'Shipping weight (kg)', name: shippingWeightKg, widget: number, value_type: float, min: 0, step: 0.05, required: false, hint: 'Packed weight, used for Shiprocket rates. Leave empty to use the default from Settings → Shipping.' }
       - { label: Hide from website, name: hidden, widget: boolean, default: false, required: false, hint: 'Turn on to take the product off the site without deleting it.' }
       - { label: Featured on homepage, name: featured, widget: boolean, default: false, required: false }
       - { label: Bestseller badge, name: bestseller, widget: boolean, default: false, required: false }
@@ -101,3 +102,60 @@ collections:
       - { label: Search keywords, name: tags, widget: list, required: false, hint: 'Comma-separated words that help search, e.g. pearl, korean, gift' }
       - { label: Full catalogue title, name: catalogueTitle, widget: string, required: false, hint: 'Optional. Long title from the WhatsApp catalogue.' }
       - { label: Product code, name: id, widget: string, required: false, hint: 'Leave blank for new products. Do not change existing codes.' }
+
+  - name: settings
+    label: Settings
+    description: Shop-wide settings. Changes go live about 1–2 minutes after you press Publish.
+    editor:
+      preview: false
+    files:
+      - name: shipping
+        label: Shipping charges
+        file: src/content/settings/shipping.json
+        format: json
+        fields:
+          - { label: 'Show the pincode delivery checker', name: enabled, widget: boolean, default: false, hint: 'Off: the site says shipping is confirmed on WhatsApp.' }
+          - label: 'How charges are worked out'
+            name: mode
+            widget: select
+            default: shiprocket
+            options:
+              - { label: 'Live Shiprocket rates (needs Shiprocket login saved in Netlify)', value: shiprocket }
+              - { label: 'My own zone charges below', value: zones }
+          - { label: 'Your pickup pincode (where you ship from)', name: basePincode, widget: string, pattern: ['^[1-9][0-9]{5}$', 'Enter a 6-digit pincode'] }
+          - { label: 'Minimum parcel weight (kg)', name: parcelWeightKg, widget: number, value_type: float, min: 0.5, step: 0.1, default: 0.5, hint: 'Shiprocket charges at least 0.5 kg.' }
+          - { label: 'Weight per item (kg)', name: itemWeightKg, widget: number, value_type: float, min: 0, step: 0.05, default: 0.1, hint: 'Used for products without their own shipping weight.' }
+          - { label: 'Free shipping on orders of (₹)', name: freeAbove, widget: number, value_type: int, min: 0, required: false, hint: 'Leave empty for no free shipping.' }
+          - label: 'Zone charge: same city'
+            name: local
+            widget: object
+            collapsed: true
+            hint: 'Pincodes that start with the same 3 digits as yours. Also used if Shiprocket is unreachable.'
+            fields:
+              - { label: 'Charge (₹)', name: fee, widget: number, value_type: int, min: 0, required: false, hint: 'Leave empty to say the charge is confirmed on WhatsApp.' }
+              - { label: 'Delivery time', name: days, widget: string, required: false, hint: 'For example: 3–5 days' }
+          - label: 'Zone charge: same state'
+            name: state
+            widget: object
+            collapsed: true
+            hint: 'Pincodes in your state (same postal circle).'
+            fields:
+              - { label: 'Charge (₹)', name: fee, widget: number, value_type: int, min: 0, required: false, hint: 'Leave empty to say the charge is confirmed on WhatsApp.' }
+              - { label: 'Delivery time', name: days, widget: string, required: false, hint: 'For example: 3–5 days' }
+          - label: 'Zone charge: rest of India'
+            name: national
+            widget: object
+            collapsed: true
+            hint: 'Everywhere else, except remote areas.'
+            fields:
+              - { label: 'Charge (₹)', name: fee, widget: number, value_type: int, min: 0, required: false, hint: 'Leave empty to say the charge is confirmed on WhatsApp.' }
+              - { label: 'Delivery time', name: days, widget: string, required: false, hint: 'For example: 3–5 days' }
+          - label: 'Zone charge: remote areas'
+            name: remote
+            widget: object
+            collapsed: true
+            hint: 'J&K, Ladakh, North-East, Sikkim, Andaman & Nicobar, Lakshadweep.'
+            fields:
+              - { label: 'Charge (₹)', name: fee, widget: number, value_type: int, min: 0, required: false, hint: 'Leave empty to say the charge is confirmed on WhatsApp.' }
+              - { label: 'Delivery time', name: days, widget: string, required: false, hint: 'For example: 3–5 days' }
+          - { label: 'Note under the checker', name: note, widget: string, required: false }

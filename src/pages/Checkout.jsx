@@ -12,6 +12,9 @@ import { INDIAN_STATES } from '../data/indianStates'
 import { validateCheckout, normalisePhone } from '../utils/validation'
 import { buildOrderMessage, createOrderRef, openWhatsApp, whatsappUrl } from '../utils/whatsapp'
 import { orderTotals } from '../utils/pricing'
+import { isValidPincode } from '../utils/shipping'
+import usePincode from '../hooks/usePincode'
+import useCartShipping from '../hooks/useCartShipping'
 import { storage, session } from '../utils/storage'
 import { cn } from '../utils/cn'
 
@@ -39,7 +42,12 @@ export default function Checkout() {
   const { toast } = useToast()
   const navigate = useNavigate()
   const saved = storage.get('customer', null)
-  const [form, setForm] = useState(() => ({ ...EMPTY, ...(saved || {}), notes: '' }))
+  const [savedPin, setSavedPin] = usePincode()
+  const [form, setForm] = useState(() => {
+    const f = { ...EMPTY, ...(saved || {}), notes: '' }
+    if (isValidPincode(savedPin)) f.pin = savedPin
+    return f
+  })
   const [remember, setRemember] = useState(!!saved)
   const [errors, setErrors] = useState({})
   const [submitting, setSubmitting] = useState(false)
@@ -47,12 +55,16 @@ export default function Checkout() {
 
   const set = (key) => (e) => {
     const value = e.target.value
-    setForm((f) => ({ ...f, [key]: key === 'pin' ? value.replace(/\D/g, '').slice(0, 6) : value }))
+    const next = key === 'pin' ? value.replace(/\D/g, '').slice(0, 6) : value
+    setForm((f) => ({ ...f, [key]: next }))
+    if (key === 'pin' && isValidPincode(next)) setSavedPin(next)
     if (errors[key]) setErrors((er) => ({ ...er, [key]: undefined }))
   }
 
   const customer = useMemo(() => ({ ...form, phone: normalisePhone(form.phone) || form.phone.trim() }), [form])
-  const preview = useMemo(() => buildOrderMessage({ customer, items, orderRef: 'OC-XXXXXX-XXXX' }), [customer, items])
+  const shippingState = useCartShipping(items, isValidPincode(form.pin) ? form.pin : '')
+  const quote = shippingState.quote
+  const preview = useMemo(() => buildOrderMessage({ customer, items, quote, orderRef: 'OC-XXXXXX-XXXX' }), [customer, items, quote])
 
   const submit = (e) => {
     e.preventDefault()
@@ -72,7 +84,7 @@ export default function Checkout() {
     setSubmitting(true)
     const clean = Object.fromEntries(Object.entries(customer).map(([k, v]) => [k, typeof v === 'string' ? v.trim() : v]))
     const orderRef = createOrderRef()
-    const message = buildOrderMessage({ customer: clean, items, orderRef })
+    const message = buildOrderMessage({ customer: clean, items, orderRef, quote })
     const url = whatsappUrl(message)
 
     if (remember) {
@@ -87,7 +99,7 @@ export default function Checkout() {
       url,
       name: clean.name,
       items: items.map(({ key, name, quantity, price, variants, image }) => ({ key, name, quantity, price, variants, image })),
-      totals: orderTotals(items),
+      totals: orderTotals(items, quote),
       createdAt: Date.now(),
     })
 
@@ -212,7 +224,7 @@ export default function Checkout() {
 
           <div className="lg:col-span-5">
             <div className="lg:sticky lg:top-28">
-              <OrderSummary items={items} showItems>
+              <OrderSummary items={items} showItems shippingState={shippingState}>
                 <button type="submit" disabled={submitting} className="btn-whatsapp mt-7 w-full">
                   <WhatsAppIcon size={18} /> Place order on WhatsApp
                 </button>

@@ -46,6 +46,7 @@ function normalise(raw, slug) {
     variants: list(raw.variants)
       .filter((v) => v && v.name && list(v.options).length)
       .map((v) => ({ name: v.name, options: list(v.options) })),
+    shippingWeightKg: num(raw.shippingWeightKg),
     hidden: !!raw.hidden,
   }
 }

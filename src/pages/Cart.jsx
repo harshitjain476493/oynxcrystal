@@ -69,7 +69,7 @@ export default function Cart() {
           </div>
           <div className="lg:col-span-5">
             <div className="lg:sticky lg:top-28">
-              <OrderSummary items={items}>
+              <OrderSummary items={items} showChecker>
                 <Link to="/checkout" className="btn-primary mt-7 w-full">Proceed to checkout</Link>
               </OrderSummary>
               <OrderNote className="mt-4" />

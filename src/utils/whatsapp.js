@@ -28,8 +28,8 @@ const variantText = (variants) =>
  * Structured order message sent to the business on WhatsApp.
  * @param {{customer: object, items: array, orderRef?: string}} order
  */
-export const buildOrderMessage = ({ customer, items, orderRef }) => {
-  const { subtotal, shipping, total } = orderTotals(items)
+export const buildOrderMessage = ({ customer, items, orderRef, quote = null }) => {
+  const { subtotal, shipping, total } = orderTotals(items, quote)
   const lines = []
 
   lines.push(`Hello ${SITE.name}!`)
@@ -61,7 +61,7 @@ export const buildOrderMessage = ({ customer, items, orderRef }) => {
     lines.push('Shipping: to be confirmed')
     lines.push(`Estimated total: ${formatPricePlain(total)} + shipping`)
   } else {
-    lines.push(`Shipping: ${shipping === 0 ? 'Free' : formatPricePlain(shipping)}`)
+    lines.push(`Shipping (estimate${quote?.days ? `, ${quote.days}` : ''}): ${shipping === 0 ? 'Free' : formatPricePlain(shipping)}`)
     lines.push(`Estimated total: ${formatPricePlain(total)}`)
   }
   if (customer.notes?.trim()) {

@@ -91,3 +91,44 @@ to take access away.
 - **"Not Found" after logging in** → the `repo:` line in `config.yml` doesn't match your repository name, or your
   GitHub account isn't a collaborator on it.
 - **Change doesn't show on the site** → wait 2 minutes and refresh; check **Deploys** in Netlify for a failed build.
+
+---
+
+## Shipping charges by pincode (Shiprocket)
+
+Customers can type their pincode on a product page, in the bag or at checkout and see the delivery
+charge. The charge is also added to the WhatsApp order message. It stays switched off until you
+turn it on.
+
+### One-time setup
+
+1. **Create a Shiprocket account** at shiprocket.in and complete KYC.
+2. **Add your pickup address** in Shiprocket: Settings → Pickup Addresses.
+3. **Create an API user** in Shiprocket: Settings → API → Configure → Create an API User.
+   Use a *different* email from your main Shiprocket login, and set a password.
+4. **Save the API user in Netlify** (never in the code or the admin):
+   Netlify → your site → Site configuration → Environment variables → Add a variable:
+   - `SHIPROCKET_EMAIL` = the API user's email
+   - `SHIPROCKET_PASSWORD` = the API user's password
+   Then Deploys → Trigger deploy → Deploy site, so the new values are picked up.
+5. **Switch it on** in the admin: Settings → Shipping charges
+   - Show the pincode delivery checker: on
+   - How charges are worked out: Live Shiprocket rates
+   - Your pickup pincode: the pincode of your pickup address
+   - Publish.
+
+### How the charge is worked out
+
+- The site asks Shiprocket for prepaid courier rates from your pickup pincode to the customer's
+  pincode and shows the **cheapest** courier, rounded up to the next rupee.
+- Parcel weight = number of items × "Weight per item" (or a product's own *Shipping weight*),
+  never less than the "Minimum parcel weight" (Shiprocket bills at least 0.5 kg).
+- "Free shipping on orders of" makes shipping ₹0 at or above that amount.
+- If Shiprocket can't be reached, the site uses your **zone charges** if you filled them in;
+  otherwise it says the charge will be confirmed on WhatsApp.
+- If no courier serves the pincode, the customer is asked to message you on WhatsApp.
+
+### Without Shiprocket
+
+Choose "My own zone charges below" and fill in a charge for each zone (same city, same state,
+rest of India, remote areas). No account or Netlify variables are needed.

@@ -9,6 +9,7 @@ import Availability, { isAvailable } from '../components/product/Availability'
 import VariantSelector from '../components/product/VariantSelector'
 import ProductBadges from '../components/product/ProductBadges'
 import QuantitySelector from '../components/ui/QuantitySelector'
+import PincodeChecker from '../components/cart/PincodeChecker'
 import { AccordionItem } from '../components/ui/Accordion'
 import SectionHeading from '../components/ui/SectionHeading'
 import ProductGrid from '../components/product/ProductGrid'
@@ -128,6 +129,7 @@ function ProductView({ product }) {
                 <button type="button" onClick={buyNow} disabled={!available} className="btn-outline w-full">
                   Buy now
                 </button>
+                <PincodeChecker items={[{ price: unitPrice, quantity: qty, shippingWeightKg: product.shippingWeightKg }]} className="border border-line bg-porcelain p-4" />
                 <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-1">
                   <button
                     type="button"

@@ -1,8 +1,19 @@
 import { formatPrice } from '../../utils/currency'
 import { orderTotals } from '../../utils/pricing'
+import useCartShipping from '../../hooks/useCartShipping'
+import PincodeChecker from './PincodeChecker'
 
-export default function OrderSummary({ items, children, showItems = false }) {
-  const { subtotal, shipping, total } = orderTotals(items)
+const PENDING = {
+  idle: 'Enter your pincode',
+  loading: 'Checking…',
+  unserviceable: 'Confirmed on WhatsApp',
+}
+
+export default function OrderSummary({ items, children, showItems = false, shippingState, showChecker = false }) {
+  const own = useCartShipping(items)
+  const { status, quote } = shippingState || own
+  const { subtotal, shipping, total } = orderTotals(items, quote)
+  const pending = PENDING[status] || 'Confirmed on WhatsApp'
   const count = items.reduce((n, i) => n + i.quantity, 0)
   return (
     <div className="border border-line bg-porcelain p-6 sm:p-8">
@@ -29,14 +40,18 @@ export default function OrderSummary({ items, children, showItems = false }) {
           ))}
         </ul>
       )}
+      {showChecker && <PincodeChecker items={items} compact className="mt-6 border-b border-line pb-6" />}
       <dl className="mt-6 space-y-3 text-[14px]">
         <div className="flex justify-between">
           <dt className="text-muted">Subtotal ({count} {count === 1 ? 'item' : 'items'})</dt>
           <dd className="tabular-nums">{formatPrice(subtotal)}</dd>
         </div>
         <div className="flex justify-between gap-4">
-          <dt className="text-muted">Shipping</dt>
-          <dd className="text-right">{shipping == null ? <span className="text-muted">Confirmed on WhatsApp</span> : shipping === 0 ? 'Free' : <span className="tabular-nums">{formatPrice(shipping)}</span>}</dd>
+          <dt className="text-muted">
+            Shipping
+            {quote && <span className="block text-[12px] text-subtle">To {quote.pin}{quote.days ? ` · ${quote.days}` : ''}</span>}
+          </dt>
+          <dd className="text-right">{shipping == null ? <span className="text-muted">{pending}</span> : shipping === 0 ? 'Free' : <span className="tabular-nums">{formatPrice(shipping)}</span>}</dd>
         </div>
         <div className="flex items-baseline justify-between border-t border-line pt-4">
           <dt className="text-[12px] uppercase tracking-[0.18em] text-ink">Estimated total</dt>

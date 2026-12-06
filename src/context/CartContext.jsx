@@ -50,6 +50,7 @@ export function CartProvider({ children }) {
             price: priceFor(product, l.variants),
             originalPrice: product.originalPrice,
             quantity: clampQty(l.quantity),
+            shippingWeightKg: product.shippingWeightKg,
           }
         })
         .filter(Boolean),

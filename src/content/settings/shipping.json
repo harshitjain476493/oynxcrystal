@@ -1,0 +1,13 @@
+{
+  "enabled": false,
+  "mode": "shiprocket",
+  "basePincode": "",
+  "parcelWeightKg": 0.5,
+  "itemWeightKg": 0.1,
+  "freeAbove": null,
+  "local": { "fee": null, "days": "" },
+  "state": { "fee": null, "days": "" },
+  "national": { "fee": null, "days": "" },
+  "remote": { "fee": null, "days": "" },
+  "note": "Delivery charge is an estimate for your pincode. We confirm the final amount on WhatsApp."
+}
