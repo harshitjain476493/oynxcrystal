@@ -8,6 +8,10 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
   <body>
+    <script>
+      // Decap loads config.yml relative to this page, so it needs the trailing slash.
+      if (!/\/$/.test(location.pathname)) location.replace(location.pathname + '/' + location.search + location.hash)
+    </script>
     <!-- Decap CMS: edits src/content/products/*.json in the GitHub repo; Netlify rebuilds the site after each save. -->
     <script src="/admin/decap/decap-cms.js"></script>
   </body>

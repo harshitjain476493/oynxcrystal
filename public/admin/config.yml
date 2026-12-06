@@ -15,8 +15,8 @@ backend:
 # Lets the admin run against your local files when testing with `npx decap-server` (ignored on the live site)
 local_backend: true
 
-site_url: https://onyxcrystals.netlify.app
-display_url: https://onyxcrystals.netlify.app
+site_url: https://oynxcrystals.netlify.app
+display_url: https://oynxcrystals.netlify.app
 logo_url: /favicon.svg
 
 media_folder: public/images/products

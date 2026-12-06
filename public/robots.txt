@@ -5,4 +5,4 @@ Disallow: /order-sent
 Disallow: /cart
 Disallow: /admin
 
-Sitemap: https://onyxcrystals.netlify.app/sitemap.xml
+Sitemap: https://oynxcrystals.netlify.app/sitemap.xml

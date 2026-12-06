@@ -7,7 +7,7 @@ export const SITE = {
   shortName: 'Onyx Crystals',
   handle: 'onyxcrystals.co',
   // TODO: replace with the final production domain once it is connected on Netlify.
-  url: 'https://onyxcrystals.netlify.app',
+  url: 'https://oynxcrystals.netlify.app',
   tagline: 'Crystal jewellery for timeless beauty',
   // Taken from the brand's WhatsApp Business catalogue description.
   description:

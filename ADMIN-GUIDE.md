@@ -1,6 +1,6 @@
 # ONYX CRYSTALS — Store admin guide
 
-The website has a private admin panel at **`/admin`** (for example `https://onyxcrystals.netlify.app/admin`).
+The website has a private admin panel at **`/admin`** (for example `https://oynxcrystals.netlify.app/admin`).
 From there you can add, edit, hide and delete products, change prices and stock, and upload photos.
 
 - Customers never see it: it isn't linked anywhere, search engines are told not to index it, and **only people who
@@ -33,7 +33,7 @@ there (instead of drag-and-drop).
 ### 3. Let the admin panel sign in with GitHub
 1. Go to https://github.com/settings/developers → **OAuth Apps → New OAuth App**.
    - Application name: `ONYX CRYSTALS admin`
-   - Homepage URL: your site address, e.g. `https://onyxcrystals.netlify.app`
+   - Homepage URL: your site address, e.g. `https://oynxcrystals.netlify.app`
    - **Authorization callback URL: `https://api.netlify.com/auth/done`**
 2. Click **Register application**, copy the **Client ID**, then **Generate a new client secret** and copy it
    (you can only see it once).
