@@ -5,6 +5,8 @@ backend:
   name: github
   repo: harshitjain476493/oynxcrystal
   branch: main
+  # Netlify site that holds the GitHub OAuth provider (Site configuration > Access & security > OAuth)
+  site_domain: oynxcrystals.netlify.app
   commit_messages:
     create: 'Add product: {{slug}}'
     update: 'Update product: {{slug}}'
