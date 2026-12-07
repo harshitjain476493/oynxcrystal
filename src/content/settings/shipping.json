@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "mode": "shiprocket",
-  "basePincode": "452005",
+  "basePincode": "452009",
   "parcelWeightKg": 0.5,
   "itemWeightKg": 0.1,
   "freeAbove": null,
