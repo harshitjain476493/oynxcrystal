@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react'
 import ProductImage from './ProductImage'
 import { useLockBody, useEscape } from '../../hooks/useLockBody'
 import { cn } from '../../utils/cn'
+import { asset } from '../../utils/asset'
 
 /**
  * Product gallery: thumbnails, swipeable main image, hover zoom (desktop)
@@ -149,7 +150,7 @@ export default function ProductGallery({ images, name }) {
             onTouchStart={onTouchStart}
             onTouchEnd={onTouchEnd}
           >
-            <img src={images[index]} alt={`${name} — image ${index + 1}`} className="max-h-[88vh] max-w-[94vw] object-contain" />
+            <img src={asset(images[index])} alt={`${name} — image ${index + 1}`} className="max-h-[88vh] max-w-[94vw] object-contain" />
             <button type="button" onClick={() => setLightbox(false)} aria-label="Close" className="absolute top-4 right-4 grid h-12 w-12 place-items-center text-ink">
               <X size={24} strokeWidth={1.3} />
             </button>

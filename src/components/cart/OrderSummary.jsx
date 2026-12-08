@@ -2,6 +2,7 @@ import { formatPrice } from '../../utils/currency'
 import { orderTotals } from '../../utils/pricing'
 import useCartShipping from '../../hooks/useCartShipping'
 import PincodeChecker from './PincodeChecker'
+import { asset } from '../../utils/asset'
 
 const PENDING = {
   idle: 'Enter your pincode',
@@ -23,7 +24,7 @@ export default function OrderSummary({ items, children, showItems = false, shipp
           {items.map((i) => (
             <li key={i.key} className="flex gap-3">
               <div className="relative shrink-0">
-                <img src={i.image} alt="" className="h-16 w-16 bg-cream object-cover" loading="lazy" />
+                <img src={asset(i.image)} alt="" className="h-16 w-16 bg-cream object-cover" loading="lazy" />
                 <span className="absolute -top-2 -right-2 grid h-5 min-w-5 place-items-center rounded-full bg-ink px-1 text-[10px] text-ivory tabular-nums">{i.quantity}</span>
               </div>
               <div className="min-w-0 flex-1">

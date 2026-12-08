@@ -5,14 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, nofollow" />
     <title>ONYX CRYSTALS · Store admin</title>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   </head>
   <body>
     <script>
-      // Decap loads config.yml relative to this page, so it needs the trailing slash.
+      // The admin loads config.yml relative to this page, so it needs the trailing slash.
       if (!/\/$/.test(location.pathname)) location.replace(location.pathname + '/' + location.search + location.hash)
     </script>
-    <!-- Decap CMS: edits src/content/products/*.json in the GitHub repo; Netlify rebuilds the site after each save. -->
-    <script src="/admin/decap/decap-cms.js"></script>
+    <!-- Sveltia CMS (free, open source, Decap-compatible): edits src/content/*.json in the GitHub repo.
+         GitHub Actions rebuilds and republishes the site on GitHub Pages after each save. -->
+    <script src="https://unpkg.com/@sveltia/cms@5/dist/sveltia-cms.js"></script>
   </body>
 </html>

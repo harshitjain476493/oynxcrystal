@@ -7,7 +7,7 @@ const cache = new Map()
 async function fetchRate(pin, weight) {
   const key = `${pin}|${weight}`
   if (!cache.has(key)) {
-    const p = fetch(`/api/shipping-rate?pin=${pin}&weight=${weight}`)
+    const p = fetch(`${SHIPPING_SETTINGS.rateApiUrl}?${new URLSearchParams({ pin, weight, from: SHIPPING_SETTINGS.basePincode })}`)
       .then((r) => r.json())
       .catch(() => ({ ok: false, reason: 'error' }))
     cache.set(key, p)
@@ -24,7 +24,7 @@ async function fetchRate(pin, weight) {
 export default function useShippingQuote(pin, subtotal, weightKg) {
   const ready = shippingReady()
   const valid = isValidPincode(pin)
-  const live = ready && valid && SHIPPING_SETTINGS.mode === 'shiprocket'
+  const live = ready && valid && SHIPPING_SETTINGS.mode === 'shiprocket' && !!SHIPPING_SETTINGS.rateApiUrl
   const [rate, setRate] = useState({ key: '', res: null })
   const key = `${pin}|${weightKg}`
 

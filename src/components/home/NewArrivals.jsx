@@ -1,3 +1,4 @@
+import { asset } from '../../utils/asset'
 import { Link } from 'react-router-dom'
 import { newArrivalProducts } from '../../data/products'
 import SectionHeading from '../ui/SectionHeading'
@@ -14,7 +15,7 @@ export default function NewArrivals() {
         <div className="grid gap-x-3.5 gap-y-10 sm:gap-x-6 lg:grid-cols-12">
           <Reveal className="lg:col-span-5">
             <Link to="/shop?sort=newest" className="group relative block h-full overflow-hidden bg-cream">
-              <img src="/images/products/tulip-chain-bracelet-1.webp" alt="New arrival: tulip chain bracelet on a pink velvet box" loading="lazy" className="aspect-[4/5] h-full w-full object-cover transition-transform duration-[1.4s] ease-(--ease-luxe) group-hover:scale-[1.04] lg:aspect-auto" />
+              <img src={asset("/images/products/tulip-chain-bracelet-1.webp")} alt="New arrival: tulip chain bracelet on a pink velvet box" loading="lazy" className="aspect-[4/5] h-full w-full object-cover transition-transform duration-[1.4s] ease-(--ease-luxe) group-hover:scale-[1.04] lg:aspect-auto" />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/50 to-transparent p-7 text-ivory">
                 <p className="text-[10px] uppercase tracking-[0.24em] text-ivory/80">New season</p>
                 <p className="mt-2 font-serif text-[34px] leading-none text-ivory">Little everyday luxuries</p>

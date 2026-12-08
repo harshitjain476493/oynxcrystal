@@ -1,12 +1,10 @@
-# ONYX CRYSTALS store admin (Decap CMS)
+# ONYX CRYSTALS store admin (Sveltia CMS, Decap-compatible config)
 # Setup steps: see ADMIN-GUIDE.md in the project.
 
 backend:
   name: github
   repo: harshitjain476493/oynxcrystal
   branch: main
-  # Netlify site that holds the GitHub OAuth provider (Site configuration > Access & security > OAuth)
-  site_domain: oynxcrystals.netlify.app
   commit_messages:
     create: 'Add product: {{slug}}'
     update: 'Update product: {{slug}}'
@@ -14,12 +12,9 @@ backend:
     uploadMedia: 'Upload photo: {{path}}'
     deleteMedia: 'Delete photo: {{path}}'
 
-# Lets the admin run against your local files when testing with `npx decap-server` (ignored on the live site)
-local_backend: true
-
-site_url: https://oynxcrystals.netlify.app
-display_url: https://oynxcrystals.netlify.app
-logo_url: /favicon.svg
+site_url: https://harshitjain476493.github.io/oynxcrystal
+display_url: https://harshitjain476493.github.io/oynxcrystal
+logo_url: https://harshitjain476493.github.io/oynxcrystal/favicon.svg
 
 media_folder: public/images/products
 public_folder: /images/products
@@ -120,8 +115,9 @@ collections:
             widget: select
             default: shiprocket
             options:
-              - { label: 'Live Shiprocket rates (needs Shiprocket login saved in Netlify)', value: shiprocket }
+              - { label: 'Live Shiprocket rates (needs the free shipping-rate service, see guide)', value: shiprocket }
               - { label: 'My own zone charges below', value: zones }
+          - { label: 'Live rate service address', name: rateApiUrl, widget: string, required: false, hint: 'Only for live Shiprocket rates: your Cloudflare Worker address, e.g. https://onyx-shipping.yourname.workers.dev. Empty = zone charges below are used.' }
           - { label: 'Your pickup pincode (where you ship from)', name: basePincode, widget: string, pattern: ['^[1-9][0-9]{5}$', 'Enter a 6-digit pincode'] }
           - { label: 'Minimum parcel weight (kg)', name: parcelWeightKg, widget: number, value_type: float, min: 0.5, step: 0.1, default: 0.5, hint: 'Shiprocket charges at least 0.5 kg.' }
           - { label: 'Weight per item (kg)', name: itemWeightKg, widget: number, value_type: float, min: 0, step: 0.05, default: 0.1, hint: 'Used for products without their own shipping weight.' }

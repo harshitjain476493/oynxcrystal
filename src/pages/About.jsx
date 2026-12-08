@@ -1,3 +1,4 @@
+import { asset } from '../utils/asset'
 import { Link } from 'react-router-dom'
 import Seo from '../components/Seo'
 import PageHeader from '../components/PageHeader'
@@ -16,7 +17,7 @@ export default function About() {
       <section className="py-16 lg:py-28">
         <div className="container-luxe grid items-center gap-12 lg:grid-cols-12">
           <Reveal className="lg:col-span-5">
-            <img src="/images/products/oxidised-silver-jhumka-earrings-combo-set-of-3-1.webp" alt="Three pairs of oxidised jhumka earrings in an ONYX CRYSTALS gift box" className="aspect-[4/5] w-full object-cover" />
+            <img src={asset("/images/products/oxidised-silver-jhumka-earrings-combo-set-of-3-1.webp")} alt="Three pairs of oxidised jhumka earrings in an ONYX CRYSTALS gift box" className="aspect-[4/5] w-full object-cover" />
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-6 lg:col-start-7">
             <h2 className="display text-[38px] sm:text-[52px]">

@@ -1,3 +1,4 @@
+import { asset } from '../../utils/asset'
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import Reveal from '../ui/Reveal'
@@ -11,7 +12,7 @@ export default function Editorial() {
           <Link to="/collections/gift-hampers" className="group grid overflow-hidden bg-ink sm:grid-cols-2 lg:grid-cols-[1fr_1.15fr]">
             <div className="relative overflow-hidden sm:order-2">
               <img
-                src="/images/products/premium-birthday-gift-hamper-for-her-1.webp"
+                src={asset("/images/products/premium-birthday-gift-hamper-for-her-1.webp")}
                 alt="ONYX CRYSTALS birthday gift hamper with jewellery, chocolates, a scrunchie and a birthday card"
                 loading="lazy"
                 className="aspect-square h-full w-full object-cover transition-transform duration-[1.6s] ease-(--ease-luxe) group-hover:scale-[1.03] lg:aspect-[5/4]"
@@ -40,7 +41,7 @@ export default function Editorial() {
           ].map((b, i) => (
             <Reveal key={b.to} delay={i * 0.1}>
               <Link to={b.to} className="group relative block overflow-hidden bg-cream">
-                <img src={b.img} alt={b.alt} loading="lazy" className="aspect-[4/5] w-full object-cover transition-transform duration-[1.4s] ease-(--ease-luxe) group-hover:scale-[1.04]" />
+                <img src={asset(b.img)} alt={b.alt} loading="lazy" className="aspect-[4/5] w-full object-cover transition-transform duration-[1.4s] ease-(--ease-luxe) group-hover:scale-[1.04]" />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink/55 via-transparent to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-7 text-ivory sm:p-9">
                   <div>

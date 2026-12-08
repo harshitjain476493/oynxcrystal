@@ -1,3 +1,4 @@
+import { asset } from '../../utils/asset'
 import { Link } from 'react-router-dom'
 import Reveal from '../ui/Reveal'
 import { GemMark } from '../icons/BrandIcons'
@@ -7,7 +8,7 @@ export default function BrandStory() {
     <section className="py-20 lg:py-32">
       <div className="container-luxe grid items-center gap-12 lg:grid-cols-12 lg:gap-8">
         <Reveal className="relative lg:col-span-5">
-          <img src="/images/products/bow-necklace-anti-tarnish-gold-1.webp" alt="Gold bow pendant necklace in an ivory gift box" loading="lazy" className="aspect-[4/5] w-full object-cover" />
+          <img src={asset("/images/products/bow-necklace-anti-tarnish-gold-1.webp")} alt="Gold bow pendant necklace in an ivory gift box" loading="lazy" className="aspect-[4/5] w-full object-cover" />
           <div className="absolute -right-3 -bottom-6 hidden h-40 w-40 place-items-center border border-gold/40 bg-ivory sm:grid lg:-right-12">
             <div className="text-center">
               <GemMark size={30} className="mx-auto text-gold" />

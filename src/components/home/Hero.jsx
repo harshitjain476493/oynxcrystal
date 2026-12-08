@@ -1,3 +1,4 @@
+import { asset } from '../../utils/asset'
 import { Link } from 'react-router-dom'
 import { m } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
@@ -20,7 +21,7 @@ export default function Hero() {
         >
           <div className="relative ml-auto aspect-[4/5] w-full overflow-hidden bg-cream sm:aspect-[5/4] lg:aspect-[4/5] lg:w-[88%]">
             {/* Hero photo: swap for a lifestyle/model shot when available */}
-            <img src="/images/products/pink-flower-pendant-necklace-1.webp" alt="Pink blossom pendant necklace from ONYX CRYSTALS on a marble stand" fetchPriority="high" className="h-full w-full object-cover" width="918" height="1084" />
+            <img src={asset("/images/products/pink-flower-pendant-necklace-1.webp")} alt="Pink blossom pendant necklace from ONYX CRYSTALS on a marble stand" fetchPriority="high" className="h-full w-full object-cover" width="918" height="1084" />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/15 via-transparent to-transparent" />
           </div>
           {/* Floating detail card */}
@@ -30,7 +31,7 @@ export default function Hero() {
             transition={{ duration: 1, delay: 0.5, ease }}
             className="absolute -bottom-8 left-0 hidden w-[36%] border-[10px] border-ivory bg-ivory shadow-soft sm:block lg:-left-10 lg:bottom-12 lg:w-[34%]"
           >
-            <img src="/images/products/tulip-pendant-necklace-1.webp" alt="" aria-hidden="true" className="aspect-[9/11] w-full object-cover" loading="lazy" />
+            <img src={asset("/images/products/tulip-pendant-necklace-1.webp")} alt="" aria-hidden="true" className="aspect-[9/11] w-full object-cover" loading="lazy" />
           </m.div>
           <m.p
             initial={{ opacity: 0 }}

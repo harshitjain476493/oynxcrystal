@@ -2,6 +2,7 @@ import { instagramPosts } from '../../data/instagram'
 import { SITE } from '../../config/site'
 import { InstagramIcon } from '../icons/BrandIcons'
 import Reveal from '../ui/Reveal'
+import { asset } from '../../utils/asset'
 
 export default function InstagramGallery() {
   const posts = instagramPosts.slice(0, 6)
@@ -21,7 +22,7 @@ export default function InstagramGallery() {
           {posts.map((p, i) => (
             <Reveal key={p.id} delay={i * 0.05}>
               <a href={p.url} target="_blank" rel="noopener noreferrer" aria-label={`View Instagram post ${i + 1}`} className="group relative block overflow-hidden bg-cream">
-                <img src={p.image} alt={p.alt} loading="lazy" className="aspect-square w-full object-cover transition-transform duration-1000 group-hover:scale-[1.06]" />
+                <img src={asset(p.image)} alt={p.alt} loading="lazy" className="aspect-square w-full object-cover transition-transform duration-1000 group-hover:scale-[1.06]" />
                 <span className="absolute inset-0 grid place-items-center bg-ink/0 text-ivory opacity-0 transition duration-500 group-hover:bg-ink/35 group-hover:opacity-100">
                   <InstagramIcon size={24} />
                 </span>

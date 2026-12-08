@@ -32,7 +32,7 @@ export default function PrivacyPolicy() {
 
       <h2>Third-party services</h2>
       <ul>
-        <li>The website is hosted on Netlify, which may log standard technical information such as IP addresses for security.</li>
+        <li>The website is hosted on GitHub Pages (GitHub, Inc.), which may log standard technical information such as IP addresses for security.</li>
         <li>Fonts are loaded from Google Fonts.</li>
         <li>Links to Instagram and WhatsApp take you to those services, which have their own privacy policies.</li>
       </ul>

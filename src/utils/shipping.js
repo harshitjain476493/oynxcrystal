@@ -28,6 +28,8 @@ export const SHIPPING_SETTINGS = {
     remote: zone(settings.remote),
   },
   note: settings.note || '',
+  // Address of the live-rate service (a free Cloudflare Worker, see ADMIN-GUIDE.md). Empty = zone charges only.
+  rateApiUrl: String(settings.rateApiUrl || import.meta.env.VITE_SHIPPING_API || '').trim(),
 }
 
 export const isValidPincode = (pin) => /^[1-9]\d{5}$/.test(String(pin || ''))
@@ -88,7 +90,7 @@ const hasZoneFees = () => Object.values(SHIPPING_SETTINGS.zones).some((z) => z.f
 export const shippingReady = () => {
   const s = SHIPPING_SETTINGS
   if (!s.enabled || !isValidPincode(s.basePincode)) return false
-  return s.mode === 'shiprocket' || hasZoneFees()
+  return (s.mode === 'shiprocket' && !!s.rateApiUrl) || hasZoneFees()
 }
 
 const applyFree = (fee, subtotal) => {

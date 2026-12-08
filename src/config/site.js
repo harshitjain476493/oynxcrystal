@@ -2,12 +2,16 @@
  * ONYX CRYSTALS — central site configuration.
  * Change business details here; every page reads from this file.
  */
+const env = (import.meta.env && import.meta.env.VITE_SITE_URL) || (typeof process !== 'undefined' && process.env.VITE_SITE_URL)
+const siteUrl = (env || 'https://harshitjain476493.github.io/oynxcrystal').replace(/\/$/, '')
+
 export const SITE = {
   name: 'ONYX CRYSTALS',
   shortName: 'Onyx Crystals',
   handle: 'onyxcrystals.co',
-  // TODO: replace with the final production domain once it is connected on Netlify.
-  url: 'https://oynxcrystals.netlify.app',
+  // Public address of the shop, without a trailing slash. Set by the build (VITE_SITE_URL);
+  // defaults to the free GitHub Pages address. Change it here too if you connect your own domain.
+  url: siteUrl,
   tagline: 'Crystal jewellery for timeless beauty',
   // Taken from the brand's WhatsApp Business catalogue description.
   description:

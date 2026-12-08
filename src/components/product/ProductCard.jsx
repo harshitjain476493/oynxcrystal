@@ -10,6 +10,7 @@ import { useAddToCart } from '../../hooks/useAddToCart'
 import { useWishlistToggle } from '../../hooks/useWishlistToggle'
 import { isAvailable } from './Availability'
 import { cn } from '../../utils/cn'
+import { asset } from '../../utils/asset'
 
 function ProductCard({ product, eager = false, sizes = '(min-width:1024px) 25vw, 50vw' }) {
   const { openQuickView } = useUI()
@@ -33,7 +34,7 @@ function ProductCard({ product, eager = false, sizes = '(min-width:1024px) 25vw,
           />
           {product.images[1] && (
             <img
-              src={product.images[1]}
+              src={asset(product.images[1])}
               alt=""
               aria-hidden="true"
               loading="lazy"

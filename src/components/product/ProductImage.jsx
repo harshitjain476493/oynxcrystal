@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { cn } from '../../utils/cn'
+import { asset } from '../../utils/asset'
 
 /** Lazy-loaded image with a soft skeleton while it loads. */
 export default function ProductImage({ src, alt, className = '', imgClassName = '', eager = false, sizes, ...rest }) {
@@ -12,7 +13,7 @@ export default function ProductImage({ src, alt, className = '', imgClassName = 
         <div className="absolute inset-0 grid place-items-center p-4 text-center text-[11px] uppercase tracking-[0.18em] text-subtle">{alt}</div>
       ) : (
         <img
-          src={src}
+          src={asset(src)}
           alt={alt}
           width="1100"
           height="1100"

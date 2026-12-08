@@ -4,6 +4,10 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  # Only used if the shop is built on Netlify again (it now lives on GitHub Pages).
+  VITE_BASE = "/"
+  VITE_SITE_URL = "https://oynxcrystals.netlify.app"
+  VITE_SHIPPING_API = "/api/shipping-rate"
 
 [[headers]]
   for = "/admin/*"

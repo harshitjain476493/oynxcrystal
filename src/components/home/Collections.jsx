@@ -5,6 +5,7 @@ import { products } from '../../data/products'
 import SectionHeading from '../ui/SectionHeading'
 import Reveal from '../ui/Reveal'
 import { cn } from '../../utils/cn'
+import { asset } from '../../utils/asset'
 
 const countFor = (slug) => products.filter((p) => p.category === slug).length
 
@@ -13,7 +14,7 @@ function Tile({ c, className = '', tall = false, index }) {
     <Reveal delay={index * 0.06} className={className}>
       <Link to={`/collections/${c.slug}`} className="group relative block h-full overflow-hidden bg-cream">
         <img
-          src={c.image}
+          src={asset(c.image)}
           alt={`${c.name} collection`}
           loading="lazy"
           className={cn(

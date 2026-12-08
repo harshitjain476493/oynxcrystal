@@ -21,5 +21,6 @@
     "fee": null,
     "days": ""
   },
-  "note": "Delivery charge is an estimate for your pincode. We confirm the final amount on WhatsApp."
+  "note": "Delivery charge is an estimate for your pincode. We confirm the final amount on WhatsApp.",
+  "rateApiUrl": ""
 }
