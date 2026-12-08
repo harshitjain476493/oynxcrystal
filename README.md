@@ -16,19 +16,17 @@ npm run preview    # serves build/ to check it
 
 Node 20.19 or newer is required.
 
-## Deploy on Netlify
+## Deploy (GitHub Pages, free)
 
-**Option A: Git (recommended)**
-1. Push this folder to a GitHub repository.
-2. In Netlify: *Add new site → Import an existing project →* pick the repo.
-3. Build command `npm run build`, publish directory `build` (already set in `netlify.toml`).
-4. Deploy. Then set your real domain in `src/config/site.js` → `SITE.url`, commit, and it redeploys.
+Every push to `main` (including every save in the store admin) runs `.github/workflows/deploy.yml`, which builds the
+site and publishes `build/` to the `gh-pages` branch. GitHub Pages serves it at
+https://harshitjain476493.github.io/oynxcrystal/ (Settings → Pages: branch `gh-pages`, folder `/`).
 
-**Option B: Drag and drop**
-Run `npm run build`, then drag the `build/` folder onto https://app.netlify.com/drop.
-
-SPA routing is handled twice for safety: `netlify.toml` and `public/_redirects` both send `/* → /index.html 200`,
-so refreshing `/product/…` or `/collections/…` works.
+- The site is built for the `/oynxcrystal/` sub-path (`VITE_BASE`); the router and image paths use it automatically.
+  Set `VITE_BASE=/` and `VITE_SITE_URL` for a custom domain (see ADMIN-GUIDE.md).
+- GitHub Pages has no SPA rewrite, so `scripts/static-routes.mjs` copies `index.html` into a folder for every page in
+  the sitemap and writes a `404.html` that redirects other paths to `/?p=<path>`, which `src/main.jsx` restores.
+- `netlify.toml` and `netlify/functions/` are kept only in case the site is moved back to Netlify.
 
 ## Where to change things
 
@@ -48,8 +46,8 @@ so refreshing `/product/…` or `/collections/…` works.
 `sitemap.xml` and `robots.txt` are regenerated from the catalogue on every build (`scripts/generate-sitemap.mjs`).
 
 ### Store admin
-A private admin panel (Decap CMS, bundled in `public/admin/`) lets the owner add, edit, hide and delete products and
-upload photos from the browser. It signs in with GitHub and saves to the repository; Netlify then rebuilds the site.
+A private admin panel (Sveltia CMS, Decap-compatible, loaded in `public/admin/`) lets the owner add, edit, hide and delete products and
+upload photos from the browser. It signs in with a GitHub access token and saves to the repository; GitHub Actions then rebuilds the site.
 Setup and day-to-day use are explained step by step in **`ADMIN-GUIDE.md`**.
 
 To try the admin locally without GitHub: run `npm run admin:local` in one terminal and `npm run dev` in another, then
@@ -89,7 +87,7 @@ src/
                            About, Contact, FAQ, ShippingReturns, PrivacyPolicy, Terms, NotFound
 scripts/                   sitemap generator
 public/                    images, favicon, og-image, _redirects
-public/admin/              store admin (Decap CMS): index.html, config.yml, bundled decap/ files
+public/admin/              store admin (Sveltia CMS): index.html, config.yml
 ```
 
 ## Still to supply or verify

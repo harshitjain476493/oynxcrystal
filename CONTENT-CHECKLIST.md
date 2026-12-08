@@ -27,7 +27,7 @@ Names and prices are from the WhatsApp catalogue screenshots. Please check:
 - **Variants:** none were visible in the catalogue, so none are set. The site fully supports them.
 
 ## 3. Business information
-- **Production domain:** `SITE.url` in `src/config/site.js` (currently `oynxcrystals.netlify.app`; also update the canonical/OG URLs in `index.html`).
+- **Production domain:** `SITE.url` in `src/config/site.js` (set by `VITE_SITE_URL` in `.github/workflows/deploy.yml`; currently `harshitjain476493.github.io/oynxcrystal`).
 - **Shipping:** charges, free-shipping threshold and delivery times. Configure in `SHIPPING`, and add specifics to `src/pages/ShippingReturns.jsx`.
 - **Returns/exchanges policy:** the page currently says eligibility is confirmed case by case on WhatsApp. Replace with your actual policy.
 - **Privacy policy and terms:** written to match how the site actually works, but have them reviewed before launch.
