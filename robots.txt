@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /checkout
+Disallow: /order-sent
+Disallow: /cart
+Disallow: /admin
+
+Sitemap: https://harshitjain476493.github.io/oynxcrystal/sitemap.xml
