@@ -3,7 +3,7 @@
  * GitHub Pages can't keep secrets, so this small service holds the Shiprocket API login
  * and answers: GET https://<your-worker>.workers.dev/?pin=452001&weight=0.5&from=452009
  *
- * Setup (see ADMIN-GUIDE.md): paste this file into a new Cloudflare Worker, then add two
+ * Setup (see ADMIN-GUIDE.md): use the Deploy to Cloudflare button in README.md (or paste this file into a new Worker) and add two
  * secret variables: SHIPROCKET_EMAIL and SHIPROCKET_PASSWORD (a Shiprocket *API user*).
  * Optional variable ALLOWED_ORIGIN, e.g. https://harshitjain476493.github.io, to only answer your shop.
  */

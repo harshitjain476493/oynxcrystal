@@ -94,28 +94,32 @@ The charge is also added to the WhatsApp order message. Change these in the admi
 
 If no zone charge is filled in, the site simply says the charge is confirmed on WhatsApp.
 
-### Optional: live Shiprocket rates (free Cloudflare Worker)
+### Live Shiprocket rates (free Cloudflare Worker, about 10 minutes)
 
-GitHub Pages can't keep secrets, so live Shiprocket rates need a tiny free helper service that holds your
-Shiprocket login. Cloudflare Workers' free plan (100,000 requests a day) is plenty.
+GitHub Pages can't keep secrets, so your Shiprocket login lives in a tiny free helper service on Cloudflare
+(free plan: 100,000 requests a day, commercial use allowed). Everything is pre-built; you only click and paste.
 
-1. **Shiprocket:** create an account at shiprocket.in, complete KYC, add your pickup address
-   (Settings → Pickup Addresses), then create an **API user** (Settings → API → Configure → Create an API User)
-   with a *different* email from your main login, and set a password.
-2. **Cloudflare:** create a free account at https://dash.cloudflare.com/sign-up
-3. Go to **Workers & Pages → Create → Create Worker** (start from "Hello World"), name it `onyx-shipping`, **Deploy**.
-4. Click **Edit code**, delete everything, paste the contents of `shipping-worker/worker.js` from the repository
-   (https://github.com/harshitjain476493/oynxcrystal/blob/main/shipping-worker/worker.js), then **Deploy**.
-5. In the Worker: **Settings → Variables and Secrets → Add**:
-   - `SHIPROCKET_EMAIL` (type **Secret**) = the API user's email
-   - `SHIPROCKET_PASSWORD` (type **Secret**) = the API user's password
-   - `ALLOWED_ORIGIN` (type Text, optional) = `https://harshitjain476493.github.io`
-6. Copy the Worker's address (like `https://onyx-shipping.yourname.workers.dev`).
-7. In the admin: **Settings → Shipping charges**
+1. **Shiprocket API user** (only you can do this): in Shiprocket, complete KYC, add your pickup address
+   (Settings → Pickup Addresses), then **Settings → API → Configure → Create an API User**. Use a *different* email
+   from your main Shiprocket login and set a password. Keep the email and password handy.
+2. **Deploy the helper:** open
+   https://deploy.workers.cloudflare.com/?url=https://github.com/harshitjain476493/oynxcrystal/tree/main/shipping-worker
+   - Sign up / sign in to Cloudflare (free, no card needed) and connect your GitHub when asked.
+   - When it asks for **SHIPROCKET_EMAIL** and **SHIPROCKET_PASSWORD**, paste the API user's email and password.
+     Leave **ALLOWED_ORIGIN** as it is.
+   - Click **Create and deploy**. (Cloudflare also makes a small copy of the helper's code in your GitHub; that's normal.)
+3. When it finishes, copy the Worker's address, like `https://onyx-shipping.yourname.workers.dev`.
+   You can check it works by opening `<that address>/?pin=110001&from=<your pickup pincode>` - it should show a
+   price (`"ok":true`).
+4. In the store admin: **Settings → Shipping charges**
+   - Show the pincode delivery checker: **on**
    - How charges are worked out: **Live Shiprocket rates**
    - **Live rate service address:** paste the Worker address
    - Your pickup pincode: the pincode of your pickup address
-   - Save.
+   - Save. Live rates show on the site in 2–3 minutes.
+
+To change the Shiprocket password later: Cloudflare → Workers & Pages → `onyx-shipping` → Settings →
+Variables and Secrets → edit `SHIPROCKET_PASSWORD`.
 
 How it's worked out: the site asks Shiprocket for prepaid courier rates from your pickup pincode to the customer's
 pincode and shows the **cheapest** courier, rounded up to the next rupee. Parcel weight = number of items ×

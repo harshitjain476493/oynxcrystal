@@ -1,0 +1,10 @@
+{
+  // ONYX CRYSTALS live shipping rates (Shiprocket). Free Cloudflare Workers plan is enough.
+  "name": "onyx-shipping",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "vars": {
+    "ALLOWED_ORIGIN": "https://harshitjain476493.github.io"
+  }
+}

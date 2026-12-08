@@ -1,0 +1,25 @@
+{
+  "name": "onyx-shipping",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "SHIPROCKET_EMAIL": {
+        "description": "Email of your Shiprocket API user (Shiprocket → Settings → API → Create an API User). Not your main login."
+      },
+      "SHIPROCKET_PASSWORD": {
+        "description": "Password of that Shiprocket API user."
+      },
+      "ALLOWED_ORIGIN": {
+        "description": "Your shop's address. Leave as is unless you use your own domain."
+      }
+    }
+  }
+}
